@@ -1,0 +1,26 @@
+.content {
+    text-align: center;
+    color: black;
+    background-color: #fff;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: auto;
+}
+
+.sider {
+    text-align: center;
+    line-height: 120px;
+    color: black;
+    background-color: #fff;
+}
+
+.footer {
+    text-align: center;
+    background-color: #fff;
+}
+
+.layoutContainer {
+    overflow: hidden;
+    width: calc(50% - 8px);
+}
